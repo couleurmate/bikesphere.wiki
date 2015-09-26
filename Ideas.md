@@ -6,4 +6,6 @@
 
 - http://labs.mediatek.com/site/global/developer_tools/mediatek_linkit/documentation/car-tracker/tutorial/index.gsp
 
+- Follow me feature : leader sets the destination, the follower rides at his/her speed !
+
 
