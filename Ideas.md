@@ -10,4 +10,6 @@
 
 - https://www.hackster.io/challenges/smart-devices-for-smart-cities
 
+- https://superpedestrian.com/
+
 
