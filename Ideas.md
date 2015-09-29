@@ -8,4 +8,6 @@
 
 - Follow me feature : leader sets the destination, the follower rides at his/her speed !
 
+- https://www.hackster.io/challenges/smart-devices-for-smart-cities
+
 
