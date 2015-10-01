@@ -12,4 +12,6 @@
 
 - https://superpedestrian.com/
 
+- http://iotmanifesto.org/
+
 
