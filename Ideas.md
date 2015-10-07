@@ -14,4 +14,5 @@
 
 - http://iotmanifesto.org/
 
+- http://www.balight.com/
 
