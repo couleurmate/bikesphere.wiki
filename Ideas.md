@@ -16,3 +16,5 @@
 
 - http://www.balight.com/
 
+- http://linuxfr.org/news/comment-creer-une-carte-open-street-map
+
